@@ -1,0 +1,7 @@
+/// Named route constants used for GetX navigation.
+abstract final class AppRoutes {
+  static const String splash = '/splash';
+  static const String dummySplash = '/dummy-splash';
+  static const String home = '/home';
+  static const String addProduct = '/add-product';
+}
