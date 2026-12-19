@@ -22,4 +22,37 @@ abstract final class AppColors {
 
   /// Error and destructive action color.
   static const Color error = Color(0xFFC62828);
+
+  /// Dark background used on authentication screens.
+  static const Color authBackground = Color(0xFF0F0E14);
+
+  /// Elevated input and social button fill on dark authentication screens.
+  static const Color authSurface = Color(0xFF191820);
+
+  /// Subtle border color for dark authentication inputs and cards.
+  static const Color authBorder = Color(0xFF2A2934);
+
+  /// Primary violet accent color on authentication screens.
+  static const Color authAccent = Color(0xFF846BFF);
+
+  /// Leading icon violet color inside authentication inputs.
+  static const Color authIcon = Color(0xFF936BFF);
+
+  /// Primary text color on dark authentication screens.
+  static const Color authTextPrimary = Color(0xFFFFFFFF);
+
+  /// Secondary/subtitle text color on dark authentication screens.
+  static const Color authTextSecondary = Color(0xFFB3B2BE);
+
+  /// Muted hint and divider text color on dark authentication screens.
+  static const Color authTextMuted = Color(0xFF8E8D99);
+
+  /// Login button gradient start (cornflower blue).
+  static const Color authButtonStart = Color(0xFF6294FF);
+
+  /// Login button gradient middle (indigo-violet).
+  static const Color authButtonMid = Color(0xFF6F5CFF);
+
+  /// Login button gradient end (vivid purple).
+  static const Color authButtonEnd = Color(0xFF7B33F5);
 }

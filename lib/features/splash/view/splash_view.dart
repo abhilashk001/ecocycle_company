@@ -26,8 +26,6 @@ class SplashView extends GetView<SplashController> {
                 color: AppColors.textPrimary,
               ),
             ),
-            const SizedBox(height: 24),
-            const CircularProgressIndicator(color: AppColors.primary),
           ],
         ),
       ),
